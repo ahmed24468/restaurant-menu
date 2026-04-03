@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "home": "الرئيسية",
+    "menu": "القائمة",
+    "admin": "الإدارة",
+    "logout": "تسجيل الخروج",
+    "login": "تسجيل الدخول",
+    "selectLanguage": "اختر اللغة"
+  },
+  "admin": {
+    "categories": "الفئات",
+    "items": "عناصر القائمة",
+    "hours": "ساعات العمل",
+    "settings": "الإعدادات",
+    "addCategory": "إضافة فئة",
+    "addItem": "إضافة عنصر",
+    "edit": "تعديل",
+    "delete": "حذف",
+    "save": "حفظ",
+    "cancel": "إلغاء"
+  },
+  "hours": {
+    "title": "ساعات العمل",
+    "today": "ساعات اليوم",
+    "open": "مفتوح الآن",
+    "closed": "مغلق",
+    "viewAll": "عرض كل الساعات",
+    "showLess": "عرض أقل",
+    "status": "الحالة",
+    "opensAt": "يفتح في",
+    "closesAt": "يغلق في"
+  },
+  "form": {
+    "name": "الاسم",
+    "nameHe": "الاسم (عبري)",
+    "nameAr": "الاسم (عربي)",
+    "description": "الوصف",
+    "descriptionHe": "الوصف (عبري)",
+    "descriptionAr": "الوصف (عربي)",
+    "price": "السعر",
+    "image": "الصورة",
+    "category": "الفئة"
+  },
+  "search": "البحث في القائمة...",
+  "add": "أضف إلى السلة"
+}

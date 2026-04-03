@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "home": "בית",
+    "menu": "תפריט",
+    "admin": "ניהול",
+    "logout": "התנתק",
+    "login": "התחבר",
+    "selectLanguage": "בחר שפה"
+  },
+  "admin": {
+    "categories": "קטגוריות",
+    "items": "פריטי תפריט",
+    "hours": "שעות פעילות",
+    "settings": "הגדרות",
+    "addCategory": "הוסף קטגוריה",
+    "addItem": "הוסף פריט",
+    "edit": "ערוך",
+    "delete": "מחק",
+    "save": "שמור",
+    "cancel": "בטל"
+  },
+  "hours": {
+    "title": "שעות פעילות",
+    "today": "שעות היום",
+    "open": "פתוח עכשיו",
+    "closed": "סגור",
+    "viewAll": "הצג את כל השעות",
+    "showLess": "הצג פחות",
+    "status": "סטטוס",
+    "opensAt": "נפתח ב",
+    "closesAt": "נסגר ב"
+  },
+  "form": {
+    "name": "שם",
+    "nameHe": "שם (עברית)",
+    "nameAr": "שם (ערבית)",
+    "description": "תיאור",
+    "descriptionHe": "תיאור (עברית)",
+    "descriptionAr": "תיאור (ערבית)",
+    "price": "מחיר",
+    "image": "תמונה",
+    "category": "קטגוריה"
+  },
+  "search": "חפש בתפריט...",
+  "add": "הוסף לעגלה"
+}

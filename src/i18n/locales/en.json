@@ -1,0 +1,46 @@
+{
+  "nav": {
+    "home": "Home",
+    "menu": "Menu",
+    "admin": "Admin",
+    "logout": "Logout",
+    "login": "Login",
+    "selectLanguage": "Select Language"
+  },
+  "admin": {
+    "categories": "Categories",
+    "items": "Menu Items",
+    "hours": "Operating Hours",
+    "settings": "Settings",
+    "addCategory": "Add Category",
+    "addItem": "Add Item",
+    "edit": "Edit",
+    "delete": "Delete",
+    "save": "Save",
+    "cancel": "Cancel"
+  },
+  "hours": {
+    "title": "Operating Hours",
+    "today": "Today's Hours",
+    "open": "Open Now",
+    "closed": "Closed",
+    "viewAll": "View All Hours",
+    "showLess": "Show Less",
+    "status": "Status",
+    "opensAt": "Opens At",
+    "closesAt": "Closes At"
+  },
+  "form": {
+    "name": "Name",
+    "nameHe": "Name (Hebrew)",
+    "nameAr": "Name (Arabic)",
+    "description": "Description",
+    "descriptionHe": "Description (Hebrew)",
+    "descriptionAr": "Description (Arabic)",
+    "price": "Price",
+    "image": "Image",
+    "category": "Category"
+  },
+  "search": "Search menu items...",
+  "add": "Add to Cart"
+}
