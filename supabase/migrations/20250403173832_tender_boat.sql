@@ -19,7 +19,7 @@ BEGIN
     SELECT 1 FROM storage.buckets WHERE id = 'images'
   ) THEN
     INSERT INTO storage.buckets (id, name, public, avif_autodetection)
-    VALUES ('images', 'images', false, false);
+    VALUES ('images', 'images', true, false);
   END IF;
 END $$;
 
